@@ -1,0 +1,348 @@
+<!--Formation expérience projet engagement/bénévolat compétences Certification
+
+-> compétences -> tech,ique + transversales -> dans pres 
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Gabriel Reichmann — étudiant ingénieur en informatique, développement web et cybersécurité.">
+  <title>Gabriel Reichmann — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#home" aria-label="Accueil"><span class="logo-text">&lt;/&gt;</span></a>
+      <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <ul class="nav-menu">
+        <li><a class="nav-link" href="#about">Qui je suis</a></li>
+        <li><a class="nav-link" href="#experiences">Expériences</a></li>
+        <li><a class="nav-link" href="#reperes">Projets</a></li>
+        <li><a class="nav-link" href="#engagements">Engagements</a></li>
+        <li><a class="nav-link" href="#competences">Compétences</a></li>
+        <li><a class="nav-link" href="#diplomes">Diplômes</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <button class="language-toggle" type="button" aria-label="Switch to English">EN</button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Portfolio · Parcours & compétences</p>
+            <h1>Gabriel Reichmann<br>
+            <h2>Étudiant en 4ème année d'ingénieur en informatique</h2>
+            <p class="hero-description">Un parcours construit autour du développement, des systèmes informatiques et de projets concrets, avec une curiosité particulière pour la cybersécurité et la technique.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#experiences">Découvrir mon parcours <i class="fa-solid fa-arrow-down"></i></a>
+              <a class="btn btn-secondary" href="#contact">Me contacter</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="terminal-card">
+              <div class="terminal-top"><div class="window-controls"><i></i><i></i><i></i></div><span>gabriel@portfolio:~</span></div>
+              <div class="terminal-body">
+                <p><span class="terminal-muted">$</span> whoami</p>
+                <p class="terminal-output">Gabriel Reichmann</p>
+                <p><span class="terminal-muted">$</span> focus --current</p>
+                <p class="terminal-output">Développement · Réseaux · Cybersécurité</p>
+                <p><span class="terminal-muted">$</span> status</p>
+                <p><span class="terminal-success">●</span> Toujours en apprentissage<span class="cursor">_</span></p>
+              </div>
+            </div>
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Défiler"><span></span></a>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="section-kicker">01 / Présentation</p>
+          <h2>Qui je suis <span class="highlight">?</span></h2>
+          <p>Mon parcours, ma façon d'apprendre et ce qui me motive.</p>
+        </header>
+        <div class="about-layout">
+          <article class="glass-panel about-main">
+            <h3>Construire, comprendre, améliorer.</h3>
+            <p>Je suis Gabriel Reichmann, étudiant ingénieur en informatique à l'ESAIP. J'aime comprendre comment les systèmes fonctionnent, concevoir des solutions utiles et apprendre en passant par la pratique.</p>
+            <p>Mes expériences m'ont amené à travailler sur des sujets variés : développement d'un site web complet pour une école de musique, mobilité internationale à Hochschule Hof et projets techniques au sein d'Innov'Lab.</p>
+            <p>Je cherche à relier les compétences techniques — développement, infrastructure et électronique — à des qualités de méthode, d'autonomie et de travail en équipe.</p>
+          </article>
+          <aside class="about-aside">
+            <div class="fact-card"><span class="fact-icon"><i class="fa-solid fa-graduation-cap"></i></span><div><small>Formation</small><strong>ESAIP</strong><span>Cycle ingénieur informatique</span></div></div>
+            <div class="fact-card"><span class="fact-icon"><i class="fa-solid fa-code"></i></span><div><small>Domaines</small><strong>IT & développement</strong><span>Web · Systèmes · Cybersécurité</span></div></div>
+            <div class="fact-card"><span class="fact-icon"><i class="fa-solid fa-globe-europe"></i></span><div><small>Ouverture</small><strong>International</strong><span>Semestre Erasmus à Hof, Allemagne</span></div></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <section id="experiences" class="section experiences-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="section-kicker">02 / Mise en pratique</p>
+          <h2>Mes expériences <span class="highlight">& projets</span></h2>
+          <p>Trois expériences analysées à travers les missions, les compétences mobilisées et les apprentissages.</p>
+        </header>
+
+        <div class="experience-list">
+          <article class="experience-card">
+            <div class="experience-index">01</div>
+            <div class="experience-content">
+              <div class="experience-meta"><span class="tag">Stage</span><span><i class="fa-solid fa-location-dot"></i> Rethel</span></div>
+              <h3>Création d'un site web — École de musique privée</h3>
+              <p class="experience-lead">Concevoir et développer un site web complet pour répondre aux besoins d'une structure réelle.</p>
+              <div class="experience-columns">
+                <div><h4><i class="fa-solid fa-list-check"></i> Missions & réalisation</h4><p>Prise en compte du besoin de l'école, conception de la solution et réalisation du site sur l'ensemble de la stack. Le projet m'a amené à suivre une démarche complète, de la réflexion initiale jusqu'à la mise en œuvre.</p></div>
+                <div><h4><i class="fa-solid fa-brain"></i> Compétences développées</h4><ul><li>Développement web full-stack</li><li>Analyse du besoin et conception</li><li>Autonomie et résolution de problèmes</li><li>Organisation et suivi d'un projet</li><li>Communication avec un commanditaire</li></ul></div>
+              </div>
+              <div class="reflection"><strong>Analyse réflexive</strong><p>Cette expérience m'a fait passer d'exercices techniques à une réalisation destinée à un utilisateur réel. J'ai appris à prendre en compte les attentes du client, à faire des choix cohérents et à considérer le site comme un ensemble — interface, logique applicative et fonctionnement global.</p></div>
+              <div class="skill-tags"><span>Full-stack</span><span>Gestion de projet</span><span>Relation client</span><span>Autonomie</span></div>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-index">02</div>
+            <div class="experience-content">
+              <div class="experience-meta"><span class="tag tag-purple">Mobilité internationale</span><span><i class="fa-solid fa-location-dot"></i> Hof, Allemagne</span></div>
+              <h3>Erasmus — Hochschule Hof</h3>
+              <p class="experience-lead">Étudier dans un environnement international et découvrir une autre approche de l'enseignement supérieur.</p>
+              <div class="experience-columns">
+                <div><h4><i class="fa-solid fa-list-check"></i> Expérience vécue</h4><p>Réalisation d'un séjour Erasmus à la Hochschule Hof. Cette mobilité m'a permis d'évoluer dans un nouvel environnement académique, de m'adapter à d'autres méthodes de travail et de vivre une expérience interculturelle.</p></div>
+                <div><h4><i class="fa-solid fa-brain"></i> Compétences développées</h4><ul><li>Adaptation à un nouvel environnement</li><li>Communication interculturelle</li><li>Autonomie au quotidien</li><li>Ouverture d'esprit</li><li>Capacité à apprendre dans un contexte différent</li></ul></div>
+              </div>
+              <div class="reflection"><strong>Analyse réflexive</strong><p>Cette mobilité m'a appris à sortir de mes habitudes et à m'adapter à un cadre nouveau. Au-delà des connaissances académiques, elle a renforcé mon autonomie, ma capacité d'adaptation et mon aisance dans un contexte international.</p></div>
+              <div class="skill-tags"><span>International</span><span>Adaptabilité</span><span>Autonomie</span><span>Communication</span></div>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-index">03</div>
+            <div class="experience-content">
+              <div class="experience-meta"><span class="tag tag-orange">Engagement associatif · 2 ans</span><span><i class="fa-solid fa-location-dot"></i> Innov'Lab</span></div>
+              <h3>Membre actif — projets techniques et fabrication</h3>
+              <p class="experience-lead">Participer à la vie du laboratoire et remettre en état ou réaliser des équipements techniques.</p>
+              <div class="experience-columns">
+                <div><h4><i class="fa-solid fa-list-check"></i> Réalisations</h4><ul><li>Remise à neuf d'imprimantes 3D</li><li>Intervention sur la partie électrique d'une borne d'arcade</li><li>Participation aux activités et projets collectifs de l'association</li></ul></div>
+                <div><h4><i class="fa-solid fa-brain"></i> Compétences développées</h4><ul><li>Diagnostic et maintenance matérielle</li><li>Électronique et câblage électrique</li><li>Recherche de pannes et résolution de problèmes</li><li>Travail en équipe et partage de connaissances</li><li>Persévérance et rigueur</li></ul></div>
+              </div>
+              <div class="reflection"><strong>Analyse réflexive</strong><p>Ces projets m'ont permis de développer une approche concrète du diagnostic : observer, comprendre le fonctionnement, identifier l'origine d'un problème puis intervenir avec méthode. J'ai également appris à collaborer sur des réalisations qui mêlent plusieurs domaines techniques.</p></div>
+              <div class="skill-tags"><span>Maintenance</span><span>Impression 3D</span><span>Électricité</span><span>Travail d'équipe</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <section id="reperes" class="section projects-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="section-kicker">06 / Autres réalisations</p>
+          <h2>Quelques repères <span class="highlight">techniques</span></h2>
+          <p>Des projets personnels et académiques qui complètent mon parcours.</p>
+        </header>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-icon"><i class="fa-solid fa-earth-europe"></i></div><h3>Simulateur spatial</h3><p>Simulation interactive du système solaire prenant en compte les forces gravitationnelles pour calculer les trajectoires des corps célestes.</p><div class="skill-tags"><span>Python</span></div><a href="https://github.com/LittlePork1/Simulateur-Espace" target="_blank" rel="noopener">Voir sur GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="project-card"><div class="project-icon"><i class="fa-solid fa-gamepad"></i></div><h3>Scripts FiveM</h3><p>Développement de scripts personnalisés, de métiers immersifs et d'interfaces interactives pour des serveurs roleplay.</p><div class="skill-tags"><span>Lua</span><span>FiveM</span></div><a href="https://github.com/LittlePork1/LP_Tabac" target="_blank" rel="noopener">LP_Tabac <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="https://github.com/LittlePork1/Mission_CarDealer" target="_blank" rel="noopener">LP_CarDealer <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="project-card"><div class="project-icon"><i class="fa-brands fa-wordpress"></i></div><h3>Blog Erasmus</h3><p>Installation WordPress avec prise en charge multisite, conçue pour accueillir plus de 60 étudiants.</p><div class="skill-tags"><span>WordPress</span><span>PHP</span></div><a href="https://blog-erasmus.esaip.org/" target="_blank" rel="noopener">Voir le site <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="project-card"><div class="project-icon"><i class="fa-solid fa-server"></i></div><h3>NAS & services</h3><p>Installation d'un NAS sous ZimaOS, avec Tailscale et des services déployés et gérés via Portainer.</p><div class="skill-tags"><span>Docker</span><span>Portainer</span><span>Tailscale</span></div></article>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section id="engagements" class="section engagement-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="section-kicker">04 / Engagements · 2025–2027</p>
+          <h2>Mes engagements <span class="highlight">bénévoles</span></h2>
+          <p>Des projets associatifs où je mets en pratique mes compétences en électronique, réparation informatique et conception 3D.</p>
+        </header>
+
+        <article class="engagement-panel">
+          <div class="engagement-mark"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <div class="engagement-copy">
+            <span class="tag tag-orange">Innov'Lab · 2025–2027</span>
+            <h3>Membre actif · Projets techniques et fabrication</h3>
+            <p>Au sein d'Innov'Lab, je participe à la remise en état d'équipements et à la réalisation de projets concrets. Je prends en charge des interventions pratiques, de l'assemblage à la mise au point, en mobilisant des compétences en électronique, en mécanique et en fabrication numérique.</p>
+            <div class="engagement-highlights">
+              <div><strong>Bornes d'arcade</strong><span>Montage et câblage de l'électronique de la borne</span></div>
+              <div><strong>Imprimantes 3D</strong><span>Remontage, remplacement de composants et remise en fonctionnement</span></div>
+              <div><strong>Conception 3D</strong><span>Modélisation et création de supports imprimés en 3D</span></div>
+            </div>
+            <div class="reflection">
+              <strong>Compétences développées</strong>
+              <p>Diagnostic, assemblage, câblage, maintenance, modélisation 3D, impression 3D et travail en équipe. Ces projets m'apprennent à partir d'un besoin concret, à trouver une solution technique et à la tester jusqu'à obtenir un résultat fonctionnel.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="engagement-panel engagement-panel-secondary">
+          <div class="engagement-mark"><i class="fa-solid fa-laptop-medical"></i></div>
+          <div class="engagement-copy">
+            <span class="tag tag-orange">ESAIP Repair · 2025–2027</span>
+            <h3>Responsable du site ESAIP Repair</h3>
+            <p>Je suis responsable du site ESAIP Repair et participe aux activités de réparation de matériel informatique. J'interviens sur différents équipements afin de prolonger leur durée de vie et de leur rendre leur fonctionnement.</p>
+            <div class="engagement-highlights">
+              <div><strong>Cartes graphiques</strong><span>Diagnostic et réparation de cartes graphiques</span></div>
+              <div><strong>PC portables</strong><span>Remplacement de pâte thermique et maintenance</span></div>
+              <div><strong>Responsabilité web</strong><span>Gestion et suivi du site ESAIP Repair</span></div>
+            </div>
+            <div class="reflection">
+              <strong>Ce que cela m'apporte</strong>
+              <p>Cette responsabilité associe organisation, autonomie et compétences techniques. Elle me permet de développer une démarche méthodique : identifier une panne, rechercher son origine, intervenir avec soin puis vérifier le résultat.</p>
+            </div>
+          </div>
+        </article>
+
+        <div class="engagement-gallery">
+          <div class="gallery-heading">
+            <div><p class="section-kicker">En images</p><h3>Quelques réalisations</h3></div>
+            <p>Ajoute tes photos dans le dossier <code>images/</code> en conservant les noms indiqués sous chaque emplacement.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <!-- <img src="images/borne-arcade.jpg" alt="Montage électronique de la borne d'arcade" loading="lazy"> -->
+              <figcaption><strong>Borne d'arcade</strong><span>Montage électronique et câblage · <code>borne-arcade.jpg</code></span></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <!-- <img src="images/imprimantes-3d.jpg" alt="Imprimantes 3D remontées et remises en état" loading="lazy"> -->
+              <figcaption><strong>Remise en état des imprimantes 3D</strong><span>Remontage et remplacement de pièces · <code>imprimantes-3d.jpg</code></span></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <!-- <img src="images/esaip-repair.jpg" alt="Activité et site ESAIP Repair" loading="lazy"> -->
+              <figcaption><strong>ESAIP Repair</strong><span>Responsabilité du site et activité de réparation · <code>esaip-repair.jpg</code></span></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <!-- <img src="images/reparation-pc.jpg" alt="Intervention de maintenance sur un ordinateur portable" loading="lazy"> -->
+              <figcaption><strong>Maintenance informatique</strong><span>Réparation de cartes graphiques et entretien de PC · <code>reparation-pc.jpg</code></span></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <!-- <img src="images/modelisation-3d.jpg" alt="Modélisation 3D d'un support conçu pour impression" loading="lazy"> -->
+              <figcaption><strong>Conception 3D</strong><span>Modélisation de supports destinés à l'impression 3D · <code>modelisation-3d.jpg</code></span></figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="note">Période indiquée : 2025–2027. Tu peux préciser les dates ou ajouter d'autres interventions au fil de tes projets.</p>
+      </div>
+    </section>
+
+
+
+
+
+
+
+    <section id="competences" class="section skills-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="section-kicker">03 / Prise de recul</p>
+          <h2>Compétences <span class="highlight">développées</span></h2>
+          <p>Ce que ces expériences m'ont permis de mobiliser et de renforcer.</p>
+        </header>
+        <div class="competency-grid">
+          <article class="competency-card"><span class="competency-icon"><i class="fa-solid fa-laptop-code"></i></span><h3>Développement & conception</h3><p>Analyser un besoin, concevoir une solution et réaliser un site web sur l'ensemble de la stack.</p><div class="skill-tags"><span>Développement web</span><span>Full-stack</span><span>Conception</span></div></article>
+          <article class="competency-card"><span class="competency-icon"><i class="fa-solid fa-screwdriver-wrench"></i></span><h3>Compétences techniques</h3><p>Diagnostiquer un équipement, comprendre son fonctionnement et intervenir sur des éléments matériels et électriques.</p><div class="skill-tags"><span>Maintenance</span><span>Électronique</span><span>Impression 3D</span></div></article>
+          <article class="competency-card"><span class="competency-icon"><i class="fa-solid fa-diagram-project"></i></span><h3>Conduite de projet</h3><p>Structurer son travail, avancer par étapes, rechercher des solutions et prendre en compte les besoins des utilisateurs.</p><div class="skill-tags"><span>Organisation</span><span>Autonomie</span><span>Résolution de problèmes</span></div></article>
+          <article class="competency-card"><span class="competency-icon"><i class="fa-solid fa-people-group"></i></span><h3>Compétences humaines</h3><p>Collaborer, communiquer, s'adapter à des interlocuteurs et environnements différents.</p><div class="skill-tags"><span>Équipe</span><span>Adaptabilité</span><span>Communication</span></div></article>
+        </div>
+        <div class="professional-skills">
+          <div><p class="section-kicker">Compétences métiers</p><h3>Des savoir-faire transférables au monde professionnel</h3></div>
+          <ul class="professional-list">
+            <li><i class="fa-solid fa-check"></i> Développer et faire évoluer une solution informatique</li>
+            <li><i class="fa-solid fa-check"></i> Comprendre un besoin et le traduire en réalisation concrète</li>
+            <li><i class="fa-solid fa-check"></i> Diagnostiquer un dysfonctionnement technique</li>
+            <li><i class="fa-solid fa-check"></i> Documenter, organiser et suivre son travail</li>
+            <li><i class="fa-solid fa-check"></i> Travailler en équipe dans un contexte multiculturel</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+    <section id="diplomes" class="section diplomas-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="section-kicker">05 / Certifications & formations</p>
+          <h2>Mes <span class="highlight">diplômes</span> & certifications</h2>
+          <p>Des certifications techniques qui témoignent de mon investissement dans les réseaux, les systèmes et les outils numériques.</p>
+        </header>
+        <div class="diploma-grid">
+          <article class="diploma-card">
+            <div class="diploma-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <div>
+              <span class="tag tag-orange">Cisco Networking Academy</span>
+              <h3>Parcours CCNA · 1 à 5</h3>
+              <p>Certifications et modules du parcours Cisco, du niveau introductif (ITN) jusqu'à <strong>CyberOps Associate</strong>.</p>
+              <div class="skill-tags"><span>Réseaux</span><span>Infrastructure</span><span>Cybersécurité</span><span>CyberOps Associate</span></div>
+            </div>
+          </article>
+          <article class="diploma-card">
+            <div class="diploma-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div>
+              <span class="tag tag-orange">MathWorks</span>
+              <h3>Certification / formation MathWorks</h3>
+              <p>Formation et validation de compétences autour de l'environnement et des outils MathWorks.</p>
+              <div class="skill-tags"><span>MathWorks</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="diploma-contact">Les justificatifs et détails des certifications peuvent être communiqués sur demande. <a href="#contact">N'hésitez pas à me contacter</a> si vous souhaitez les consulter.</p>
+      </div>
+    </section>
+
+
+
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-container">
+        <div><p class="section-kicker">07 / Échangeons</p><h2>Discutons  ?</h2><p>Je suis disponible pour échanger autour de mon parcours, de mes projets et de futures opportunités dans l'informatique.</p></div>
+        <div class="contact-links">
+          <a href="mailto:GabrielR@gmx.fr"><i class="fa-solid fa-envelope"></i><span><small>Email</small>GabrielR@gmx.fr</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://www.linkedin.com/in/greichmann/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i><span><small>LinkedIn</small>Mon profil professionnel</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a href="https://github.com/LittlePork1" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><span><small>GitHub</small>Mes dépôts et projets</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><span><span class="logo-text">&lt;/&gt;</span> Gabriel Reichmann</span><span>Portfolio · <span id="year"></span></span><a href="#home">Retour en haut ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
